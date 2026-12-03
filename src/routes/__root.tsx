@@ -110,6 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "alternate", type: "text/plain", title: "LLMs Context", href: "/llms.txt" },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "icon", type: "image/png", href: "/favicon-32.png" },
@@ -118,6 +119,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "alternate", type: "application/rss+xml", title: "Zuxo Player — Blog", href: "/rss.xml" },
     ],
     scripts: [
+      { type: "application/ld+json", children: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Zuxo Player — O Melhor Reprodutor IPTV sem travar com +35.000 canais em 4K\",\"description\":\"Zuxo Player: streaming e reprodutor IPTV premium com +35.000 canais, filmes de cinema, séries completas, futebol e pay-per-view em 4K. Tecnologia anti-freeze, ativação imediata e suporte no WhatsApp.\",\"url\":\"https://zuxoplayer.website/\",\"inLanguage\":\"pt-BR\",\"about\":{\"@type\":\"Thing\",\"name\":\"Zuxo Player\",\"description\":\"Zuxo Player: streaming e reprodutor IPTV premium com +35.000 canais, filmes de cinema, séries completas, futebol e pay-per-view em 4K. Tecnologia anti-freeze, ativação imediata e suporte no WhatsApp.\"},\"speakable\":{\"@type\":\"SpeakableSpecification\",\"cssSelector\":[\"h1\",\"h2\",\"main p\"]}}" },
       { type: "application/ld+json", children: JSON.stringify(orgSchema) },
       { type: "application/ld+json", children: JSON.stringify(siteSchema) },
     ],
