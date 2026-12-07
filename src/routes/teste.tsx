@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Teste Zuxo Player Grátis — Solicite Acesso Imediato pelo WhatsApp";
 const DESCRIPTION =
@@ -48,7 +49,7 @@ function TestePage() {
             </ul>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <WhatsAppButton keyword="Teste Grátis Zuxo Player" label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
-              <WhatsAppButton keyword="Assinatura Zuxo Player" label="Ver Planos e Assinar" variant="primary" size="lg" />
+              <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura Zuxo Player" label="Ver Planos e Assinar" variant="primary" size="lg" />
             </div>
           </div>
 
