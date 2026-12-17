@@ -5,28 +5,28 @@ export interface FaqItem {
 
 export const HOME_FAQ: FaqItem[] = [
   {
-    q: "O que é o Zuxo Player e como funciona?",
-    a: "O Zuxo Player é uma solução avançada de streaming IPTV que combina um reprodutor ultra veloz com mais de 35.000 canais ao vivo, filmes de cinema e séries completas em 4K, Full HD e HD. Ao solicitar seu acesso via WhatsApp, você recebe as credenciais de ativação (Xtream Codes / M3U) com tutorial de instalação para começar a assistir em menos de 5 minutos.",
+    q: "Como configurar o Zuxo Player via Xtream Codes ou lista M3U?",
+    a: "Abra o Zuxo Player no seu aparelho, escolha login Xtream Codes ou URL M3U e insira o servidor, usuário e senha enviados após a ativação. O guia EPG carrega automaticamente.",
   },
   {
-    q: "O Zuxo Player trava durante os jogos de futebol ou horários de pico?",
-    a: "Não. O Zuxo Player opera com servidores de alta capacidade e rotas CDN otimizadas no Brasil, aliados à compressão avançada H.265 (HEVC). Essa arquitetura reduz o atraso (delay), elimina travamentos e mantém a transmissão estável mesmo durante finais de campeonatos e horários de alto tráfego.",
+    q: "Em quais dispositivos o Zuxo Player tem melhor desempenho?",
+    a: "O Zuxo Player roda com zapping rápido em TV Box Android, Fire TV Stick, smartphones Android/iPhone e Smart TVs compatíveis com listas IPTV.",
   },
   {
-    q: "Em quais dispositivos e televisores posso usar o Zuxo Player?",
-    a: "O Zuxo Player é compatível com uma ampla gama de dispositivos: Smart TVs (Samsung Tizen, LG webOS, Roku TV e Android TV), TV Box, Amazon Fire TV Stick, smartphones e tablets Android e iOS, além de computadores Windows e Mac.",
+    q: "Como pedir o teste grátis de 4 horas do Zuxo Player?",
+    a: "Clique no botão de teste grátis e fale no WhatsApp. Liberamos o acesso completo por 4 horas sem pedir cartão para você testar canais, séries e VOD.",
   },
   {
-    q: "Posso solicitar um teste grátis do Zuxo Player?",
-    a: "Sim! Disponibilizamos um teste grátis sem compromisso para que você possa comprovar na prática a velocidade de troca de canais, a qualidade de imagem em 4K e a estabilidade da grade de conteúdo antes de escolher qualquer plano.",
+    q: "Quantas telas funcionam ao mesmo tempo no Zuxo Player?",
+    a: "Todos os planos (Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300) incluem 2 telas simultâneas na mesma assinatura.",
   },
   {
-    q: "Como recebo o acesso e o suporte de instalação?",
-    a: "O atendimento e suporte do Zuxo Player são realizados diretamente pelo WhatsApp. Assim que seu pedido é confirmado, você recebe seu login, senha, URL do servidor ou lista M3U, além de um guia detalhado com suporte humano para qualquer ajuste.",
+    q: "O Zuxo Player permite organizar favoritos e bloquear canais +18?",
+    a: "Sim. Você cria sua lista de canais favoritos, continua séries de onde parou e ativa senha parental para proteger o conteúdo adulto.",
   },
   {
-    q: "Quais as formas de pagamento aceitas?",
-    a: "Aceitamos Pix com liberação automática imediata, cartões de crédito e boleto bancário de forma 100% segura.",
+    q: "O suporte ajuda na primeira configuração do Zuxo Player?",
+    a: "Sim. Nossa equipe orienta passo a passo pelo WhatsApp até os canais abrirem perfeitamente no seu aparelho.",
   },
 ];
 

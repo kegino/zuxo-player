@@ -27,9 +27,9 @@ export const PLAN_FEATURES = [
 
 export const PLANS: Plan[] = [
   { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso completo", keyword: "Plano Mensal Zuxo Player" },
-  { id: "trimestral", name: "Trimestral", price: "R$90", period: "3 meses de acesso (R$30/mês)", keyword: "Plano Trimestral Zuxo Player" },
+  { id: "trimestral", name: "Trimestral", price: "R$100", period: "3 meses de acesso (R$33,33/mês)", keyword: "Plano Trimestral Zuxo Player" },
   { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso (R$28/mês)", keyword: "Plano Semestral Zuxo Player" },
-  { id: "anual", name: "Anual", price: "R$280", period: "12 meses de acesso (R$23/mês)", keyword: "Plano Anual Zuxo Player", featured: true, badge: "Melhor Custo-Benefício" },
+  { id: "anual", name: "Anual", price: "R$300", period: "12 meses de acesso (R$25/mês)", keyword: "Plano Anual Zuxo Player", featured: true, badge: "Melhor Custo-Benefício" },
 ];
 
 export function PlanCard({ plan }: { plan: Plan }) {

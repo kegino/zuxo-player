@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const TITLE = "Planos Zuxo Player — Preços a partir de R$35/mês";
 const DESCRIPTION =
-  "Conheça os planos do Zuxo Player: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. Mais de 35.000 canais, filmes, séries e futebol em 4K.";
+  "Conheça os planos do Zuxo Player: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. Mais de 35.000 canais, filmes, séries e futebol em 4K.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({
