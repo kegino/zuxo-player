@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Benefícios do Zuxo Player — Alta Performance e Qualidade 4K sem travar";
 const DESCRIPTION =
@@ -56,7 +57,7 @@ function BeneficiosPage() {
           <p className="mx-auto mt-2 max-w-lg text-slate-300">Solicite um teste sem compromisso no WhatsApp e avalie nossa estabilidade em primeira mão.</p>
           <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
             <WhatsAppButton keyword="Teste Grátis Benefícios Zuxo Player" label="Fazer Teste Grátis" variant="whatsapp" />
-            <WhatsAppButton keyword="Assinatura Benefícios Zuxo Player" label="Assinar Agora" variant="primary" />
+            <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura Benefícios Zuxo Player" label="Assinar Agora" variant="primary" />
           </div>
         </div>
       </section>
